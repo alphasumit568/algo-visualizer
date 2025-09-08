@@ -1,0 +1,152 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+
+html,
+body {
+  height: 100%;
+  min-height: 100%;
+}
+
+body {
+  background-color: #212833;
+}
+
+.container {
+  display: flex;
+  flex-flow: column;
+  height: 100%;
+}
+
+#header {
+  width: 100%;
+  flex: 0 1 70px;
+  height: 70px;
+  overflow: hidden;
+  background-color: white;
+  position: relative;
+}
+
+a {
+  text-decoration: none;
+}
+
+#title {
+  text-align: center;
+  font-size: 27px;
+  color: black;
+  padding-top: 20px;
+  font-weight: bold;
+}
+
+#OperationContainer {
+  position: absolute;
+  top: 25px;
+  left: 20px;
+}
+
+.button {
+  width: 75px;
+  height: 25px;
+  border-radius: 5px;
+  cursor: pointer;
+  border: 0;
+  box-shadow: rgb(0 0 0 / 5%) 0 0 8px;
+  letter-spacing: 1.5px;
+  transform: uppercase;
+  transition: all 0.5s ease;
+  font-size: 15px;
+
+}
+button:hover {
+  letter-spacing: 3px;
+  background-color: #3f516f;
+  color: hsl(0, 0%, 100%);
+  box-shadow: rgb(132, 96, 199) 0px 7px 29px 0px;
+}
+
+button:active {
+  letter-spacing: 3px;
+  background-color: hsl(269, 50%, 24%);
+  color: hsl(0, 0%, 100%);
+  box-shadow: rgb(93 24 220) 0px 0px 0px 0px;
+  transform: translateY(10px);
+  transition: 100ms;
+}
+#InsertNodeField,
+#DeleteNodeField {
+  width: 120px;
+  height: 20px;
+  background-color: #e2dfe8;
+}
+#DeleteNodeField {
+  margin-left: 10px;
+}
+
+.Canvas {
+  width: 100%;
+  flex: 1 1 auto;
+  background-color: #212833;
+  overflow: hidden;
+  margin-left: auto;
+  margin-right: auto;
+  position: relative;
+}
+
+.indicator {
+  position: absolute;
+}
+.indicator text {
+  font-size: 20px !important;
+}
+
+svg {
+  margin-top: 5px;
+  width: 100%;
+  /* max-width: 1200px; */
+  height: 100%;
+  overflow: scroll;
+}
+
+.node circle {
+  fill: #ffffff;
+  stroke: #ff7d12;
+  stroke-width: 1px;
+}
+.node text {
+  font-size: 22px;
+  fill: rgb(250, 7, 7);
+}
+
+.endOfWordNode circle {
+  fill: #00911d;
+  stroke: #ffffff;
+  stroke-width: 1px;
+}
+.endOfWordNode text {
+  font-size: 23px;
+  fill: #ffffff;
+}
+
+.highlightedNode circle {
+  fill: red;
+  stroke: red;
+  stroke-width: 2px;
+}
+.highlightedNode text {
+  font-size: 23px;
+  fill: white;
+}
+
+line {
+  stroke: #099b96;
+}
+
+.null-node,
+.null-link {
+  visibility: hidden;
+}
+text {
+  fill: #ffffff;
+}

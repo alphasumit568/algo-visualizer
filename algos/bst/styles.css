@@ -1,0 +1,142 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+
+html,
+body {
+  height: 100%;
+  min-height: 100%;
+}
+
+body {
+  background-color: #212833;
+}
+
+.container {
+  display: flex;
+  flex-flow: column;
+  height: 100%;
+}
+
+a {
+  text-decoration: none;
+}
+
+#header {
+  width: 100%;
+  flex: 0 1 70px;
+  height: 70px;
+  overflow: hidden;
+  background-color: #f2ecec;
+  position: relative;
+}
+
+#title {
+  text-align: center;
+  font-size: 30px;
+  color: black;
+  padding-top: 20px;
+  font-weight: bold;
+}
+
+#OperationContainer {
+  position: absolute;
+  top: 25px;
+  left: 20px;
+}
+
+.button {
+  width: 68px;
+  height: 29px;
+  background-color: #dbd8db;
+  color: #9b9ba0;
+  border: none;
+  cursor: pointer;
+  border-radius: 8px;
+  /* width: 100px;
+  height: 45px; */
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #4b4a4b;
+  box-shadow: 0 0 0 4px #05b7145f;
+  color: #fff;
+}
+
+#InsertNodeField,
+#DeleteNodeField {
+  width: 120px;
+  height: 20px;
+  background-color: rgb(212, 200, 216);
+}
+#DeleteNodeField {
+  margin-left: 10px;
+}
+
+.Canvas {
+  width: 100%;
+  flex: 1 1 auto;
+  background-color: #504e50df;
+  overflow: hidden;
+  margin-left: auto;
+  margin-right: auto;
+  position: relative;
+}
+
+.indicator {
+  position: absolute;
+}
+.indicator text {
+  font-size: 20px !important;
+}
+
+svg {
+  margin-top: 5px;
+  width: 100%;
+  /* max-width: 1200px; */
+  height: 100%;
+  overflow: scroll;
+}
+
+.node circle {
+  fill: #29e703;
+  /* fill-opacity: 0.6; */
+  stroke: #168700;
+  stroke-width: 1px;
+}
+.node text {
+  font-size: 22px;
+  fill: #ffffff;
+}
+
+.highlightedNode circle {
+  fill: red;
+  stroke: red;
+  stroke-width: 1px;
+}
+
+.null-node,
+.null-link {
+  visibility: hidden;
+}
+
+line {
+  stroke: #099b96;
+}
+
+.LinkAnimation {
+  stroke: red;
+  stroke-dasharray: 500;
+  animation: filling 1s linear forwards;
+}
+
+@keyframes filling {
+  from {
+    stroke-dashoffset: 500;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
