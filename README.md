@@ -2,9 +2,9 @@
 
 
 View Algorithm Visualizer
-https://harshil-270.github.io/Algorithm-Visualizer/
+ https://alphasumit568.github.io/algo-visualizer/
 
-### TODO
+### TO DO
 
 - [ ] Add instructions in all visualizer to make it more user friendly.
 - [ ] Add graph / sorting algorithm description.
